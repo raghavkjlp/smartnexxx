@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Syne:wght@600;700;800;900&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: #04091a; color: #fff;
+  overflow-x: hidden; -webkit-font-smoothing: antialiased;
+}
+::selection { background: rgba(0,212,255,0.25); color: #fff; }
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #02040e; }
+::-webkit-scrollbar-thumb { background: linear-gradient(#00d4ff,#0055ff); border-radius: 2px; }
+
+/* ── Responsive grid helpers ── */
+.snx-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; }
+.snx-grid-3 { display: grid; grid-template-columns: repeat(3,1fr); gap: 22px; }
+.snx-grid-4 { display: grid; grid-template-columns: repeat(4,1fr); gap: 24px; }
+.snx-grid-edtech { display: grid; grid-template-columns: 1fr 2fr; gap: 44px; align-items: start; }
+.snx-grid-contact { display: grid; grid-template-columns: 1fr 1fr; gap: 76px; align-items: start; }
+
+@media (max-width: 960px) {
+  .snx-grid-2       { grid-template-columns: 1fr !important; gap: 40px !important; }
+  .snx-grid-3       { grid-template-columns: 1fr 1fr !important; }
+  .snx-grid-4       { grid-template-columns: 1fr 1fr !important; }
+  .snx-grid-edtech  { grid-template-columns: 1fr !important; gap: 30px !important; }
+  .snx-grid-contact { grid-template-columns: 1fr !important; gap: 40px !important; }
+}
+@media (max-width: 560px) {
+  .snx-grid-3 { grid-template-columns: 1fr !important; }
+  .snx-grid-4 { grid-template-columns: 1fr !important; }
+}
+
+/* Stats 4-col responsive */
+.snx-stats-grid { display: grid; grid-template-columns: repeat(4,1fr); }
+@media (max-width: 640px) {
+  .snx-stats-grid { grid-template-columns: 1fr 1fr !important; }
+  .snx-stats-grid > div:nth-child(2) { border-right: none !important; }
+  .snx-stats-grid > div:nth-child(3) { border-right: 1px solid rgba(255,255,255,0.05) !important; }
+}
+
+/* About image — hide accent/floating elements on mobile */
+@media (max-width: 960px) {
+  .snx-about-img-accent  { display: none !important; }
+  .snx-about-float-tag   { display: none !important; }
+  .snx-about-stat-badge  { top: -10px !important; left: 0 !important; }
+}
+
+/* Process 4-col responsive */
+.snx-process-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 24px; }
+@media (max-width: 960px) { .snx-process-grid { grid-template-columns: 1fr 1fr !important; } }
+@media (max-width: 560px) { .snx-process-grid { grid-template-columns: 1fr !important; } }
+
+/* Section padding */
+.snx-section { padding: 100px 5%; }
+@media (max-width: 768px) { .snx-section { padding: 64px 5%; } }
+@media (max-width: 480px) { .snx-section { padding: 52px 5%; } }
+
+/* Center text on mobile for section headers */
+@media (max-width: 640px) {
+  .snx-section-header { text-align: center !important; }
+}
+
+/* ── Buttons ── */
+.btn-primary {
+  background: linear-gradient(135deg,#00d4ff,#0055ff);
+  color: #fff; border: none; padding: 13px 28px; border-radius: 9px;
+  font-family: 'DM Sans',sans-serif; font-weight: 700; font-size: 14px;
+  cursor: pointer; transition: all 0.3s; letter-spacing: 0.02em;
+}
+.btn-primary:hover { transform: translateY(-3px); box-shadow: 0 12px 36px rgba(0,212,255,0.4); }
+
+.btn-outline {
+  background: transparent; color: #00d4ff;
+  border: 1.5px solid rgba(0,212,255,0.45); padding: 12px 26px; border-radius: 9px;
+  font-family: 'DM Sans',sans-serif; font-weight: 600; font-size: 14px; cursor: pointer; transition: all 0.3s;
+}
+.btn-outline:hover { background: rgba(0,212,255,0.08); transform: translateY(-3px); }
+
+/* ── Cards ── */
+.card {
+  background: rgba(255,255,255,0.025);
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: 18px; transition: all 0.35s;
+}
+.card:hover {
+  background: rgba(0,212,255,0.04); border-color: rgba(0,212,255,0.22);
+  transform: translateY(-6px); box-shadow: 0 24px 56px rgba(0,212,255,0.08);
+}
+
+/* ── Keyframes ── */
+@keyframes blink    { 0%,100%{opacity:1} 50%{opacity:0} }
+@keyframes float    { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-15px)} }
+@keyframes statscan { to{left:130%} }
+
+textarea { font-family: 'DM Sans',sans-serif; }
+img { max-width: 100%; }

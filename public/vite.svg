@@ -1,0 +1,46 @@
+<svg width="512" height="340" viewBox="40 130 432 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0047AB" />
+      <stop offset="50%" stop-color="#00BFFF" />
+      <stop offset="100%" stop-color="#00FFCC" />
+    </linearGradient>
+    <linearGradient id="grad2" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00FFCC" />
+      <stop offset="100%" stop-color="#0047AB" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+  
+  <g transform="translate(56, 106) scale(0.8)">
+    <!-- Left S part -->
+    <path d="M100,50 
+             Q50,50 30,100 
+             Q10,150 60,200 
+             L200,300 
+             Q250,340 200,380 
+             Q150,420 80,380 
+             L50,360" 
+             stroke="url(#grad1)" stroke-width="40" stroke-linecap="round" fill="none" />
+
+    <!-- Infinity Loop / Right part -->
+    <path d="M200,300 
+             Q300,380 380,300 
+             Q450,220 380,140 
+             Q300,60 200,140 
+             L60,200" 
+             stroke="url(#grad2)" stroke-width="40" stroke-linecap="round" fill="none" opacity="0.9" />
+             
+    <!-- Tech Nodes/Dots -->
+    <circle cx="100" cy="50" r="12" fill="#0047AB" />
+    <circle cx="50" cy="360" r="12" fill="#00FFCC" />
+    <circle cx="380" cy="140" r="10" fill="#00BFFF" />
+    <circle cx="380" cy="300" r="10" fill="#00FFCC" />
+    
+    <!-- Thin connecting lines for tech feel -->
+    <path d="M100,50 L200,140 M380,300 L200,300" stroke="white" stroke-width="2" opacity="0.3" />
+  </g>
+</svg>
